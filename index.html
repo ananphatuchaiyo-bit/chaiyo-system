@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>Chaiyo Customer System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h2>บันทึกข้อมูลลูกค้า</h2>
+
+<label>ชื่อลูกค้า</label>
+<input id="name" type="text">
+
+<label>เบอร์โทร</label>
+<input id="phone" type="text">
+
+<label>ที่อยู่</label>
+<textarea id="address"></textarea>
+
+<label>รายละเอียดงาน</label>
+<textarea id="detail"></textarea>
+
+<label>วันที่นัดหมาย</label>
+<input id="date" type="date">
+
+<label>ประเภทงาน</label>
+<select id="jobtype">
+  <option value="ประตู">ประตู</option>
+  <option value="สแตนเลส">สแตนเลส</option>
+  <option value="ราวบันได">ราวบันได</option>
+  <option value="อื่นๆ">อื่นๆ</option>
+</select>
+
+<label>คนรับงาน</label>
+<input id="staff" type="text">
+
+<label>อัปโหลดไฟล์ (PDF/รูป)</label>
+<input id="files" type="file" multiple>
+
+<button onclick="submitForm()">บันทึกข้อมูล</button>
+
+<script src="script.js"></script>
+</body>
+</html>

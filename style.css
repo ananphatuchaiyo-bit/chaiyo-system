@@ -1,0 +1,4 @@
+body { font-family: Arial; max-width: 500px; margin: auto; padding: 20px; }
+input, textarea, select { width: 100%; padding: 10px; margin: 8px 0; }
+button { width: 100%; padding: 12px; background: #0055ff; color: white; border: none; }
+h2 { text-align: center; }
